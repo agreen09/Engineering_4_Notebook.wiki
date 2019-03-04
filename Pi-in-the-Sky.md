@@ -8,14 +8,14 @@ We will be using a model rocket to launch our Raspberry Pi ~1000ft into the air.
 
 ## Materials
 To create our project, we will be using:
-*A 3d printer + plastic
-*A laser cutter + 3.75mm acrylic
-*An Estes model rocket kit
-*A Raspberry Pi Zero
-*A PowerBoost 500C (to power the Pi)
-*A 3.7v battery
-*An Adafruit LSM303DLHC accelerometer
-*A soldering iron
+* A 3d printer + plastic
+* A laser cutter + 3.75mm acrylic
+* An Estes model rocket kit
+* A Raspberry Pi Zero
+* A PowerBoost 500C (to power the Pi)
+* A 3.7v battery
+* An Adafruit LSM303DLHC accelerometer
+* A soldering iron
 
 ## Initial Design
 Luckily enough, the Sigma Lab already has some model rocket kits so we will not have to purchase any. 
