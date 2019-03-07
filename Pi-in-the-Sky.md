@@ -51,6 +51,7 @@ Rocket assembled | 12/13/18 | Fully assembled model rocket
 Wired everything | January | Added all sensors and chips to the rocket, fixed the ones that didn't work
 Pi Holder 2 finished | January | Printed bigger holder and got it wired
 First launch | 2/7/19 | First launch of the rocket
+Second launch | 3/4/19 | Second launch
 
 ## First Launch
 The first launch was more of a test than a proper launch. Since the C6 engine was rated for a maximum weight of 113 grams and our rocket weighed 164, we weren't even sure it would get off the ground. It did successfully lift off, but not quite according to plan. The rocket pitched forward soon after it cleared the launch rod, flew in a half circle before righting itself, then flew up several more meters before falling back over and firing straight into the ground. This was before the parachute could deploy or the engine could even cut off, so it continued firing sideways for another second or so. 
@@ -82,6 +83,50 @@ Max Y acceleration: 9.351 m/s^2
 ### Takeaways
 We decided the pitching over was likely due to it having an off-center center of mass. For the next launch, we'll switch back to the lighter Pi holder, use Solidworks to make sure the CoM is centered, and switch to an engine with a shorter burn time. If there is a same-sized engine  with a higher thrust, we'll use that. In addition, we'll shorten the time between measurement from 1 second to as quickly as possible in order to get more accurate data.  
 
+## Second Launch
+We made a number of changes for the second launch. The biggest was switching back to the smaller Pi holder and measuring data five times every second instead of one. After making a Solidworks model, we also glued a nickel to one side as a counterweight to recenter the rocket's center of mass and make for a more stable flight. 
+
+The nickel didn't seem to have the effect we hoped, but the launch was a definite improvement nonetheless. The rocket went faster and higher and higher thanks to the decreased weight, and we got much more data. However, it still had the problem of turning sideways almost as soon as it was no longer held vertical by the launch rod, then corkscrewing through the air until it slammed into the ground like an particularly dangerous lawn dart.
+
+Once again, the Pi and all the sensors and wiring were intact. No fins snapped off the rocket body this time,  but the parachute was melted and singed slightly by the engine. We'll probably replace it for the next launch. 
+
+Videos: 
+https://www.youtube.com/watch?v=qaJJW--wObI&feature=youtu.be
+https://drive.google.com/file/d/1Ol0DZs7nJRhAyiYDxUt2-Ys2Kk7EGXLJ/view?usp=sharing
+
+### Data
+Time | Altitude | Acccel X | Acccel Y | Acccel Z
+--- | --- | --- | --- | ---
+14:30:52 |	127.4069043 |	-5 |	1023 |	49
+14:30:53 |	126.8169576 |	-13 |	1020 |	54
+14:30:53 |	126.9012336 |	-6 |	1019 |	57
+14:30:53 |	126.3113156 |	-8 |	1022 |	57
+14:30:53 |	126.9855104 |	-10 |	1021 |	53
+14:30:53 |	126.6484075 |	101 |	1208 |	341
+14:30:54 |	130.2728364 |	-89 |	1800 |	83
+14:30:54 |	142.4196763 |	16 |	1980 |	203
+14:30:54 |	127.7440317 |	1204 |	2025 |	-95
+14:30:54 |	139.1285042 |	276 |	2037 |	-1018
+14:30:54 |	132.2963235 |	194 |	2040 |	-848
+14:30:55 |	140.7317655 |	-767 |	2040 |	-1213
+14:30:55 |	144.8676345 |	-321 |	2040 |	-1415
+14:30:55 |	146.8939674 |	-160 |	2040 |	-1261
+14:30:55 |	154.9187514 |	-690 |	778 |	-1575
+14:30:55 |	141.6600825 |	-200 |	530 |	-1754
+14:30:56 |	140.8161545 |	-190 |	337 |	-1718
+14:30:56 |	137.694217 |	-97 |	105 |	-1848
+14:30:56 |	136.428834 |	-132 |	-70 |	-1822
+14:30:56 |	135.8383747 |	-35 |	-70 |	-1366
+14:30:56 |	136.5131881 |	23 |	-84 |	-735
+14:30:57 |	131.453156 |	 -113 |	-171 |	-771
+14:30:57 |	130.8629794 |	118 |	-436 |	 102
+14:30:57 |	130.6943637 |	-95 |	-794 |	334
+14:30:57 |	130.9472883 |	-104 |	-877 |	408
+14:30:57 |	130.4414453 |	-118 |	-899 |	432
+14:30:58 |	131.2845307 |	-122 |	-903 |	433
+14:30:58 |	130.2728364 |	-119 |	-903 |	434
+14:30:58 |	130.6100569 |	-119 |	-906 |	433
+ 
 ## Code
 ````python
 from subprocess import call
