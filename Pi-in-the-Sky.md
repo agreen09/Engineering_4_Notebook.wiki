@@ -84,7 +84,7 @@ Max Y acceleration: 9.351 m/s^2
 We decided the pitching over was likely due to it having an off-center center of mass. For the next launch, we'll switch back to the lighter Pi holder, use Solidworks to make sure the CoM is centered, and switch to an engine with a shorter burn time. If there is a same-sized engine  with a higher thrust, we'll use that. In addition, we'll shorten the time between measurement from 1 second to as quickly as possible in order to get more accurate data.  
 
 ## Second Launch
-We made a number of changes for the second launch. The biggest was switching back to the smaller Pi holder and measuring data five times every second instead of one. After making a Solidworks model, we also glued a nickel to one side as a counterweight to recenter the rocket's center of mass and make for a more stable flight. 
+We made a number of changes for the second launch. The biggest was switching back to the smaller Pi holder and measuring data five times every second instead of one. After making a Solidworks model, we also glued a nickel underneath the PowerBoost as a counterweight to recenter the rocket's center of mass and make for a more stable flight. 
 
 The nickel didn't seem to have the effect we hoped, but the launch was a definite improvement nonetheless. The rocket went faster and higher and higher thanks to the decreased weight, and we got much more data. However, it still had the problem of turning sideways almost as soon as it was no longer held vertical by the launch rod, then corkscrewing through the air until it slammed into the ground like an particularly dangerous lawn dart.
 
@@ -92,7 +92,7 @@ Once again, the Pi and all the sensors and wiring were intact. No fins snapped o
 
 Videos: 
 https://www.youtube.com/watch?v=qaJJW--wObI&feature=youtu.be
-https://drive.google.com/file/d/1Ol0DZs7nJRhAyiYDxUt2-Ys2Kk7EGXLJ/view?usp=sharing
+https://www.youtube.com/watch?v=-XhZyA5f_r4 (slo mo)
 
 ### Data
 Time | Altitude | Acccel X | Acccel Y | Acccel Z
@@ -105,20 +105,20 @@ Time | Altitude | Acccel X | Acccel Y | Acccel Z
 14:30:53.8 |	126.6484075 |	101 |	1208 |	341
 14:30:54.0 |	130.2728364 |	-89 |	1800 |	83
 14:30:54.2 |	142.4196763 |	16 |	1980 |	203
-**14:30:54.4** |	127.7440317 |	1204 |	2025 |	-95
-**14:30:54.6** |	139.1285042 |	276 |	2037 |	-1018
-**14:30:54.8** |	132.2963235 |	194 |	2040 |	-848
-**14:30:55.0** |	140.7317655 |	-767 |	2040 |	-1213
-**14:30:55.2** |	144.8676345 |	-321 |	2040 |	-1415
-**14:30:55.4** |	146.8939674 |	-160 |	2040 |	-1261
-**14:30:55.6** |	154.9187514 |	-690 |	778 |	-1575
-**14:30:55.8** |	141.6600825 |	-200 |	530 |	-1754
-**14:30:56.0** |	140.8161545 |	-190 |	337 |	-1718
-**14:30:56.2** |	137.694217 |	-97 |	105 |	-1848
-**14:30:56.4** |	136.428834 |	-132 |	-70 |	-1822
-**14:30:56.6** |	135.8383747 |	-35 |	-70 |	-1366
-**14:30:56.8** |	136.5131881 |	23 |	-84 |	-735
-**14:30:57.0** |	131.453156 |	 -113 |	-171 |	-771
+**14:30:54.4** | 127.7440317 |	1204 |	2025 |	-95
+**14:30:54.6** | 139.1285042 |	276 |	2037 |	-1018
+**14:30:54.8** | 132.2963235 |	194 |	2040 |	-848
+**14:30:55.0** | 140.7317655 |	-767 |	2040 |	-1213
+**14:30:55.2** | 144.8676345 |	-321 |	2040 |	-1415
+**14:30:55.4** | 146.8939674 |	-160 |	2040 |	-1261
+**14:30:55.6** | 154.9187514 |	-690 |	778 |	-1575
+**14:30:55.8** | 141.6600825 |	-200 |	530 |	-1754
+**14:30:56.0** | 140.8161545 |	-190 |	337 |	-1718
+**14:30:56.2** | 137.694217 |	-97 |	105 |	-1848
+**14:30:56.4** | 136.428834 |	-132 |	-70 |	-1822
+**14:30:56.6** | 135.8383747 |	-35 |	-70 |	-1366
+**14:30:56.8** | 136.5131881 |	23 |	-84 |	-735
+**14:30:57.0** | 131.453156 |	 -113 |	-171 |	-771
 14:30:57.2 |	130.8629794 |	118 |	-436 |	 102
 14:30:57.4 |	130.6943637 |	-95 |	-794 |	334
 14:30:57.6 |	130.9472883 |	-104 |	-877 |	408
@@ -126,7 +126,12 @@ Time | Altitude | Acccel X | Acccel Y | Acccel Z
 14:30:58.0 |	131.2845307 |	-122 |	-903 |	433
 14:30:58.2 |	130.2728364 |	-119 |	-903 |	434
 14:30:58.4 |	130.6100569 |	-119 |	-906 |	433
- 
+
+Max height: 28.149 m 
+
+### Takeaways
+Despite our attempts to center the CoM, the rocket is still highly unstable. To fix this, for the next launch we'll try putting the Pi holder higher on the rocket. This raises the center of mass and should give the fins a better chance of correcting any tipping. We'll also find a more accurate way to weigh our parts (the scale in the mech lab only measures grams to the ones place), which will give us a more accurate SolidWorks model to work off of. Actually rebalancing the rocket could be difficult. More counterweight weighs the rocket down even more, and a complete redesign is time consuming. If nothing works, we could just add more engines. That always works.
+
 ## Code
 ````python
 from subprocess import call
