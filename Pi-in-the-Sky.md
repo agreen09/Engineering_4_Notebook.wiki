@@ -133,11 +133,14 @@ Max height: 28.149 m
 Despite our attempts to center the CoM, the rocket is still highly unstable. To fix this, for the next launch we'll try putting the Pi holder higher on the rocket. This raises the center of mass and should give the fins a better chance of correcting any tipping. We'll also find a more accurate way to weigh our parts (the scale in the mech lab only measures grams to the ones place), which will give us a more accurate SolidWorks model to work off of. Actually rebalancing the rocket could be difficult. More counterweight weighs the rocket down even more, and a complete redesign is time consuming. If nothing works out, we could just add more engines. That always works.
 
 ### Pictures 
-![the smaller pi holder with sensors](https://github.com/agreen09/Engineering_4_Notebook/blob/master/Small%20Pi%20Holder%20Wired.PNG)
-
 ![The smaller pi holder](https://github.com/agreen09/Engineering_4_Notebook/blob/master/Small%20Pi%20holder.PNG)
+The smaller Pi holder
+
+![the smaller pi holder with sensors](https://github.com/agreen09/Engineering_4_Notebook/blob/master/Small%20Pi%20Holder%20Wired.PNG)
+Smaller Pi holder, now with sensors!
 
 [[https://github.com/agreen09/Engineering_4_Notebook/blob/master/rocket%20assembly.PNG|the rocket assembly with the small pi holder]]
+Full rocket assembly with the small Pi holder
 
 ## Code
 ````python
