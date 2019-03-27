@@ -52,6 +52,7 @@ Wired everything | January | Added all sensors and chips to the rocket, fixed th
 Pi Holder 2 finished | January | Printed bigger holder and got it wired
 First launch | 2/7/19 | First launch of the rocket
 Second launch | 3/4/19 | Second launch
+Third launch | 3/27/19 | Third launch, rocket went straight
 
 ## First Launch
 The first launch was more of a test than a proper launch. Since the C6 engine was rated for a maximum weight of 113 grams and our rocket weighed 164, we weren't even sure it would get off the ground. It did successfully lift off, but not quite according to plan. The rocket pitched forward soon after it cleared the launch rod, flew in a half circle before righting itself, then flew up several more meters before falling back over and firing straight into the ground. This was before the parachute could deploy or the engine could even cut off, so it continued firing sideways for another second or so. 
@@ -132,14 +133,29 @@ Max height: 28.149 m
 ### Takeaways
 Despite our attempts to center the CoM, the rocket is still highly unstable. To fix this, for the next launch we'll try putting the Pi holder higher on the rocket. This raises the center of mass and should give the fins a better chance of correcting any tipping. We'll also find a more accurate way to weigh our parts (the scale in the mech lab only measures grams to the ones place), which will give us a more accurate SolidWorks model to work off of. Actually rebalancing the rocket could be difficult. More counterweight weighs the rocket down even more, and a complete redesign is time consuming. If nothing works out, we could just add more engines. That always works.
 
+## Third launch
+
+* Tried angling heavier side towards wind. Still listed that way, but went fast enough/corrected enough/was stable enough it didn't tip over and spin
+* Went really high
+* Had time for parachute to deploy, but it didn't
+* Stuck to duct tape? Packed improperly? Burned by engine? (probably burned)
+* Cone did come off though
+* Smashed into road nose down, almost hit a car 
+* Rocket very damaged, will have to rebuild whole thing
+* SD card came out of Pi on landing, no data :(
+* Raising CoM: SUCCESS!
+
 ### Pictures 
 ![The smaller pi holder](https://github.com/agreen09/Engineering_4_Notebook/blob/master/Small%20Pi%20holder.PNG)
+
 The smaller Pi holder
 
 ![the smaller pi holder with sensors](https://github.com/agreen09/Engineering_4_Notebook/blob/master/Small%20Pi%20Holder%20Wired.PNG)
+
 Smaller Pi holder, now with sensors!
 
 [[https://github.com/agreen09/Engineering_4_Notebook/blob/master/rocket%20assembly.PNG|the rocket assembly with the small pi holder]]
+
 Full rocket assembly with the small Pi holder
 
 ## Code
