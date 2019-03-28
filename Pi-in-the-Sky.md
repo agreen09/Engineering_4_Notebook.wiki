@@ -87,7 +87,7 @@ We decided the pitching over was likely due to it having an off-center center of
 ## Second Launch
 We made a number of changes for the second launch. The biggest was switching back to the smaller Pi holder and measuring data five times every second instead of one. After making a Solidworks model, we also glued a nickel underneath the PowerBoost as a counterweight to recenter the rocket's center of mass and make for a more stable flight. 
 
-The nickel didn't seem to have the effect we hoped, but the launch was a definite improvement nonetheless. The rocket went faster and higher and higher thanks to the decreased weight, and we got much more data. However, it still had the problem of turning sideways almost as soon as it was no longer held vertical by the launch rod, then corkscrewing through the air until it slammed into the ground like an particularly dangerous lawn dart.
+The nickel didn't seem to have the effect we hoped, but the launch was a definite improvement nonetheless. The rocket went faster and higher and higher thanks to the decreased weight, and we got much more data. It still had the problem of turning sideways almost as soon as it was no longer held vertical by the launch rod, then corkscrewing through the air until it slammed into the ground like an especially dangerous lawn dart.
 
 Once again, the Pi and all the sensors and wiring were intact. No fins snapped off the rocket body this time,  but the parachute was melted and singed slightly by the engine. We'll probably replace it for the next launch. 
 
@@ -134,6 +134,10 @@ Max height: 28.149 m
 Despite our attempts to center the CoM, the rocket is still highly unstable. To fix this, for the next launch we'll try putting the Pi holder higher on the rocket. This raises the center of mass and should give the fins a better chance of correcting any tipping. We'll also find a more accurate way to weigh our parts (the scale in the mech lab only measures grams to the ones place), which will give us a more accurate SolidWorks model to work off of. Actually rebalancing the rocket could be difficult. More counterweight weighs the rocket down even more, and a complete redesign is time consuming. If nothing works out, we could just add more engines. That always works.
 
 ## Third launch
+
+We reweighed all our parts to two decimal places and rebalanced the Solidworks model, but decided not to reprint anything for this launch. We also did a Flow Simulation, but didn't get any useful information from it. The only changes we made were attaching the holder near the top of the rocket instead of the bottom. We also patched the holes in the parachute with tape and removed the nickel (the fully assembled rocket turned out to be heavier on the nickel side, so keeping it would have made the tilt worse), but these changes were small enough they didn't contribute much to the results. 
+
+This time, the rocket launched almost perfectly vertical. We had angled the heavy side into the wind hoping to counteract any listing. Even though it listed anyway, the rocket was much better able to correct itself.
 
 * Tried angling heavier side towards wind. Still listed that way, but went fast enough/corrected enough/was stable enough it didn't tip over and spin
 * Went really high
