@@ -135,19 +135,11 @@ Despite our attempts to center the CoM, the rocket is still highly unstable. To 
 
 ## Third launch
 
-We reweighed all our parts to two decimal places and rebalanced the Solidworks model, but decided not to reprint anything for this launch. We also did a Flow Simulation, but didn't get any useful information from it. The only changes we made were attaching the holder near the top of the rocket instead of the bottom. We also patched the holes in the parachute with tape and removed the nickel (the fully assembled rocket turned out to be heavier on the nickel side, so keeping it would have made the tilt worse), but these changes were small enough they didn't contribute much to the results. 
+We reweighed all our parts to two decimal places and rebalanced the Solidworks model, but decided not to reprint anything for this launch. We also did a Flow Simulation, but didn't get any useful information from it. The only changes we made were attaching the holder near the top of the rocket instead of the bottom. We also patched the holes in the parachute with tape and removed the nickel (the fully assembled rocket turned out to be heavier on the nickel side, so keeping it would have made the tilt worse), but these changes were small enough they probably didn't contribute much to the results. 
 
-This time, the rocket launched almost perfectly vertical. We had angled the heavy side into the wind hoping to counteract any listing. Even though it listed anyway, the rocket was much better able to correct itself.
+This time, the rocket launched almost vertical. We had angled the heavy side into the wind hoping to counteract any listing. Even though it listed anyway, the rocket was much better able to correct itself. The rocket went high enough and stayed in the air long enough that the parachute _should _have been able to deploy, but didn't because the engine exhaust had melted a part of it together. The rocket crash landed point first on a road (nearly hitting a car), so the damage was much worse than the other launches. The rocket body was crumpled, a fin had snapped off, the Pi Holder was  folded in at the top and all three alignment pegs snapped off, the altimeter header bent (though still usable), and the parachute fused together. Unfortunately, we didn't get any data from this launch, and lost the launch tower after leaving it outside. The SD card came out of the Pi on hitting the ground, and a bad connection might've kept the sensors from initializing properly.
 
-* Tried angling heavier side towards wind. Still listed that way, but went fast enough/corrected enough/was stable enough it didn't tip over and spin
-* Went really high
-* Had time for parachute to deploy, but it didn't
-* Stuck to duct tape? Packed improperly? Burned by engine? (probably burned)
-* Cone did come off though
-* Smashed into road nose down, almost hit a car 
-* Rocket very damaged, will have to rebuild whole thing
-* SD card came out of Pi on landing, no data :(
-* Raising CoM: SUCCESS!
+For the next launch, we'll rebuild the entire rocket body, reprint the Pi Holder with the altimeter moved to the other side for improved balance, and add an LED indicator light so we can make sure the sensors are working.
 
 ### Pictures 
 ![The smaller pi holder](https://github.com/agreen09/Engineering_4_Notebook/blob/master/Small%20Pi%20holder.PNG)
