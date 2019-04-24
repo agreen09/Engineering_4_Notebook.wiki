@@ -53,6 +53,7 @@ Pi Holder 2 finished | January | Printed bigger holder and got it wired
 First launch | 2/7/19 | First launch of the rocket
 Second launch | 3/4/19 | Second launch
 Third launch | 3/27/19 | Third launch, rocket went straight
+Fourth launch | 4/22/19 | Fourth launch
 
 ## First Launch
 The first launch was more of a test than a proper launch. Since the C6 engine was rated for a maximum weight of 113 grams and our rocket weighed 164, we weren't even sure it would get off the ground. It did successfully lift off, but not quite according to plan. The rocket pitched forward soon after it cleared the launch rod, flew in a half circle before righting itself, then flew up several more meters before falling back over and firing straight into the ground. This was before the parachute could deploy or the engine could even cut off, so it continued firing sideways for another second or so. 
@@ -141,6 +142,80 @@ This time, the rocket launched almost vertical. We had angled the heavy side int
 
 For the next launch, we'll rebuild the entire rocket body, reprint the Pi Holder with the altimeter moved to the other side for improved balance, and add an LED indicator light so we can make sure the sensors are working.
 
+## Fourth Launch 
+
+The only major changes we made for this launch were the reprint of the Pi holder to switch the altimeter to be on the same side of the holder as the battery. Wiring got a little annoying, but the rocket was much better weighted for this launch.  The new rocket body, launch tower, and launch signal thing were made out of parts scavenged from the model rocket bin to save assembly time. The SD card was taped in place.
+
+The rocket was much better balanced this time. I could balance the full rocket on a finger for a few seconds, as compared to the last iteration where it would immediately fall. The flight was noticeably straighter too, not drifting nearly as far against the wind. The parachute didn't deploy again, leaving the rocket to good old fashioned lithobreaking, but it hit the field instead of asphalt. We have another crumpled rocket, a loosening accelerometer header, and sensor data that, while saved this time, ends on impact. 
+
+For launch hopefully-final number five, we're going to try and make sure the parachute deploys. This might mean adding more recovery wadding, tying it closer to the cone, or just packing it tighter. We'll also look into ways of making a more resilient rocket body so that if/when it crashes again, we won't have to make a new one. We were lucky to have left an almost fully-constructed rocket body from earlier in the year, but now, rebuilds will take way more time.
+
+### Data
+Time | Altitude | Acccel X | Acccel Y | Acccel Z
+--- | --- | --- | --- | ---
+14:55:06 |	29.8 |	100323 |	84.09284354 |	33 |	1019 |	-34
+14:55:06 |	29.8 |	100317 |	84.34463657 |	32 |	1018 |	-35
+14:55:06 |	29.8 |	100317 |	84.09284354 |	33 |	1018 |	-33
+14:55:06 |	29.8 |	100314 |	84.59643569 |	26 |	1017 |	-31
+14:55:06 |	29.8 |	100332 |	84.51250197 |	32 |	1018 |	-34
+14:55:07 |	29.8 |	100317 |	83.75712898 |	33 |	1020 |	-32
+14:55:07 |	29.8 |	100320 |	84.26070488 |	30 |	1020 |	-35
+14:55:07 |	29.8 |	100317 |	84.68037009 |	30 |	1020 |	-35
+14:55:07 |	29.8 |	100314 |	84.34463657 |	29 |	1022 |	-32
+**14:55:07 |	29.8 |	100316 |	84.93217734 |	113 |	1198 |	-77**
+**14:55:08 |	29.8 |	100235 |	91.649288 |	235 |	1830 |	-596**
+**14:55:08 |	29.7 |	100128 |	102.2375456 |	110 |	1988 |	-488**
+**14:55:08 |	29.5 |	100038 |	111.4059379 |	94 |	2027 |	-486**
+**14:55:08 |	29.3 |	99918 |	116.9613757 |	122 |	2037 |	-641**
+**14:55:08 |	29.1 |	99794 |	131.453156 |	119 |	2040 |	-919**
+**14:55:09 |	28.8 |	99635 |	140.9005442 |	526 |	1971 |	-1136**
+**14:55:09 |	28.5 |	99523 |	152.1304917 |	489 |	1929 |	-1433**
+**14:55:09 |	27.5 |	99389 |	163.5417461 |	649 |	1864 |	-1603**
+**14:55:09 |	27.9 |	99252 |	175.6429209 |	631 |	1827 |	-1454**
+14:55:09 |	27.6 |	99232 |	174.9655593 |	526 |	-398 |	-1394
+14:55:10 |	27.4 |	99271 |	173.2723489 |	492 |	-780 |	-1140
+14:55:10 |	27 |	99294 |	169.6328816 |	313 |	-736 |	-871
+14:55:10 |	26.9 |	99300 |	170.9023183 |	338 |	-609 |	-725
+14:55:10 |	26.7 |	99244 |	172.2565552 |	249 |	-485 |	-532
+14:55:10 |	26.5 |	99225 |	174.4575672 |	222 |	-387 |	-443
+14:55:11 |	26.5 |	99247 |	174.7115602 |	140 |	-300 |	-352
+14:55:11 |	26 |	99065 |	195.8995187 |	182 |	-238 |	-312
+14:55:11 |	26.2 |	99192 |	177.3365182 |	140 |	-159 |	-230
+14:55:11 |	26.2 |	99223 |	176.4050055 |	124 |	-110 |	-158
+14:55:11 |	26.2 |	99236 |	175.0502271 |	54 |	-82 |	-144
+14:55:12 |	24.4 |	98782 |	189.0298801 |	84 |	-68 |	-126
+14:55:12 |	25.6 |	98870 |	198.3601253 |	36 |	-44 |	-128
+14:55:12 |	26 |	99191 |	179.2844969 |	25 |	-4 |	-92
+14:55:12 |	26 |	99187 |	180.2162682 |	19 |	5 |	-59
+14:55:12 |	26.2 |	99246 |	173.9495999 |	21 |	-7 |	-46
+14:55:13 |	26.3 |	99275 |	172.5104943 |	51 |	-30 |	-52
+14:55:13 |	25.4 |	99062 |	212.6261732 |	73 |	-56 |	-53
+14:55:13 |	24.7 |	98837 |	194.2028886 |	88 |	-41 |	-21
+14:55:13 |	25.7 |	99193 |	180.4704022 |	205 |	-147 |	178
+14:55:13 |	25.6 |	99196 |	178.2681146 |	-11 |	-165 |	93
+14:55:14 |	25.3 |	99142 |	185.554389 |	57 |	-206 |	29
+14:55:14 |	25.3 |	99227 |	169.548258 |	-19 |	-284 |	-45
+14:55:14 |	25.7 |	99373 |	163.5417461 |	14 |	-287 |	-209
+14:55:14 |	25.4 |	99324 |	175.2195647 |	49 |	-406 |	-172
+14:55:14 |	23.8 |	98874 |	200.5666829 |	203 |	-404 |	-146
+14:55:15 |	24.7 |	99220 |	183.7747102 |	260 |	-483 |	-194
+14:55:15 |	25.2 |	99506 |	150.9478199 |	476 |	-384 |	-126
+14:55:15 |	25.2 |	99539 |	149.0896077 |	278 |	-354 |	1
+14:55:15 |	24.9 |	99354 |	176.5743652 |	20 |	-2 |	407
+14:55:15 |	23.9 |	99317 |	155.0877609 |	320 |	-407 |	-202
+14:55:16 |	24.8 |	99646 |	140.8161545 |	108 |	-644 |	-933
+14:55:16 |	23.4 |	99481 |	149.1740647 |	149 |	-799 |	-1070
+14:55:16 |	24.6 |	99700 |	142.5884825 |	206 |	-1402 |	-1261
+14:55:16 |	24.1 |	99774 |	133.7298654 |	-203 |	-604 |	236
+14:55:16 |	24.4 |	99822 |	124.4575057 |	369 |	-683 |	-418
+14:55:17 |	22.9 |	99431 |	121.0035604 |	88 |	-1124 |	-830
+14:55:17 |	24.2 |	99901 |	120.0770875 |	162 |	-1069 |	-1209
+14:55:17 |	23.8 |	99930 |	113.0049262 |	-178 |	-844 |	-1702
+14:55:17 |	23.4 |	99729 |	132.7179329 |	-13 |	-1095 |	-1886
+14:55:17 |	23.7 |	100012 |	122.5197852 |	-716 |	-1050 |	-2001
+14:55:18 |	23.8 |	100353 |	82.33046303 |	-530 |	-1029 |	-1455
+14:55:18 |	23.7 |	100322 |	84.09284354 |	-178 |	-291 |	-400
+ 
 ### Pictures 
 ![The smaller pi holder](https://github.com/agreen09/Engineering_4_Notebook/blob/master/Small%20Pi%20holder.PNG)
 
