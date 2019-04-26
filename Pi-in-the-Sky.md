@@ -8,6 +8,7 @@ We will be using a model rocket to launch our Raspberry Pi ~1000ft into the air.
 
 ## Materials
 To create our project, we will be using:
+
 * A 3d printer + plastic
 * A laser cutter + 3.75mm acrylic
 * An Estes model rocket kit
@@ -24,8 +25,9 @@ We will be designing an apparatus to attach all components to the rocket. It wil
 
 ## Potential Roadblocks
 We may run into a few problems during the course of our project that we will need to solve. These include:
-*Model rockets are very precise and the addition of extra components may prevent it from taking off properly
-*Since we can't drill any holes into the rocket itself, we will have to design an apparatus to attach the Pi to the rocket
+
+* Model rockets are very precise and the addition of extra components may prevent it from taking off properly
+* Since we can't drill any holes into the rocket itself, we will have to design an apparatus to attach the Pi to the rocket
 
 ## Planned Schedule
 We will try to complete each phase of our project by the following deadlines:
