@@ -1,6 +1,8 @@
+## Python Code
 The following is the Python code loaded onto the onboard Raspberry Pi:
 
 **NOTE: THIS IS CURRENTLY OUTDATED UNTIL WE GET GITHUB SYNCING PROPERLY**
+<details><summary>Click to expand</summary><p> 
 
 ````python
 from subprocess import call
@@ -166,7 +168,14 @@ while True:
         exit()
 ````
 
+</p></details>
+
+***
+
+## Graphing Utility
 Barrett also wrote a graphing tool in Processing to allow for rocket data analysis. The full project can be found [here](https://github.com/bcrussin/projects/tree/master/graphing_utility "Github").
+
+<details><summary>Click to expand</summary><p> 
 
 ````processing
 import java.util.*; 
@@ -1076,3 +1085,5 @@ void draw() {
   }
 }
 ````
+
+</p></details>
