@@ -171,7 +171,7 @@ Time | Altitude | Acccel X | Acccel Y | Acccel Z
 **14:55:08** |	91.649288 |	235 |	1830 |	-596
 **14:55:08** |	102.2375456 |	110 |	1988 |	-488
 **14:55:08** |	111.4059379 |	94 |	2027 |	-486
-**14:55:08 **|	116.9613757 |	122 |	2037 |	-641
+**14:55:08**|	116.9613757 |	122 |	2037 |	-641
 **14:55:08** |	131.453156 |	119 |	2040 |	-919
 **14:55:09** |	140.9005442 |	526 |	1971 |	-1136
 **14:55:09** |	152.1304917 |	489 |	1929 |	-1433
@@ -220,8 +220,14 @@ Time | Altitude | Acccel X | Acccel Y | Acccel Z
 14:55:17 |	122.5197852 |	-716 |	-1050 |	-2001
 14:55:18 |	82.33046303 |	-530 |	-1029 |	-1455
 14:55:18 |	84.09284354 |	-178 |	-291 |	-400
- 
-### Pictures 
+
+## Fifth Launch
+
+To speed up turnaround, we printed a 50 cm long cylinder to brace and straighten the rocket body, which was crumpled in launch number 4's landing. Thanks to the reinforcement, there was no need to rebuild the entire rocket, saving several days of time. We were also sure to pack the parachute much tighter so that it could actually deploy. 
+
+Our goal for this launch was to replicate the fourth one but with the parachute actually deploying. The parachute deployed just fine, but the flight itself was more like the second. The rocket tilted to the side again almost immediately after taking off and fired towards the school. The parachute fired without getting stuck this time, and the rocket drifted peacefully into some trees. The rocket probably snagged on a branch, pulling out the Pi-PowerBoost ground and Pi-altimeter 5V wires and ending the data early, but it didn't get too stuck.
+
+## Pictures 
 ![The smaller pi holder](https://github.com/agreen09/Engineering_4_Notebook/blob/master/Small%20Pi%20holder.PNG)
 
 The smaller Pi holder
