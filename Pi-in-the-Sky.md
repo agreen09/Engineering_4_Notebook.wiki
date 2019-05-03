@@ -225,7 +225,92 @@ Time | Altitude | Acccel X | Acccel Y | Acccel Z
 
 To speed up turnaround, we printed a 50 cm long cylinder to brace and straighten the rocket body, which was crumpled in launch number 4's landing. Thanks to the reinforcement, there was no need to rebuild the entire rocket, saving several days of time. We were also sure to pack the parachute much tighter so that it could actually deploy. 
 
-Our goal for this launch was to replicate the fourth one but with the parachute actually deploying. The parachute deployed just fine, but the flight itself was more like the second. The rocket tilted to the side again almost immediately after taking off and fired towards the school. The parachute fired without getting stuck this time, and the rocket drifted peacefully into some trees. The rocket probably snagged on a branch, pulling out the Pi-PowerBoost ground and Pi-altimeter 5V wires and ending the data early, but it didn't get too stuck.
+Our goal for this launch was to replicate the fourth one but with the parachute actually deploying. The parachute deployed just fine, but the flight itself was more like the second. The rocket tilted to the side again almost immediately after taking off and fired towards the school. The parachute fired without getting stuck this time, and the rocket drifted peacefully into some trees. The rocket probably snagged on a branch, pulling out the Pi-PowerBoost ground and Pi-altimeter 5V wires and ending the data early, but it didn't get stuck.
+
+The only thing that was changed for this launch was the addition of the 3D printed reinforcement, so it's probably what caused the tipping. For the next launch, we'll either lighten the reinforcement to keep the center of mass high or ditch it in favor of something else. 
+
+### Data 
+
+Bolded times are when the engine ignites, engine cuts off, parachute deploys, and the rocket hits the trees, respectively.
+
+Time | Altitude | Acccel X | Acccel Y | Acccel Z
+--- | --- | --- | --- | ---
+14:31:58 | 	30.18186238 | 	3 | 	1018 | 	-39
+14:31:58 | 	29.93137664 | 	-1 | 	1019 | 	-35
+14:31:58 | 	30.51585274 | 	0 | 	1020 | 	-35
+14:31:58 | 	30.18186238 | 	4 | 	1017 | 	-33
+14:31:58 | 	29.59740503 | 	4 | 	1017 | 	-32
+14:31:59 | 	29.93137664 | 	3 | 	1017 | 	-34
+14:31:59 | 	29.68089693 | 	6 | 	1014 | 	-37
+14:31:59 | 	29.7643895 | 	5 | 	1020 | 	-34
+14:31:59 | 	30.01487122 | 	5 | 	1019 | 	-33
+14:31:59 | 	29.68089693 | 	4 | 	1021 | 	-33
+14:32:00 | 	29.93137664 | 	1 | 	1023 | 	-35
+14:32:00 | 	30.84985382 | 	3 | 	1021 | 	-32
+**14:32:00** | 	29.68089693 | 	182 | 	1193 | 	-96
+14:32:00 | 	31.68490339 | 	-932 | 	1829 | 	-109
+14:32:00 | 	37.28146397 | 	-179 | 	1988 | 	-156
+14:32:01 | 	47.73085889 | 	43 | 	2014 | 	-169
+14:32:01 | 	68.5773743 | 	-19 | 	2034 | 	-229
+14:32:01 | 	85.1839907 | 	358 | 	2039 | 	-500
+14:32:01 | 	90.89339638 | 	375 | 	2040 | 	-777
+14:32:01 | 	114.0149403 | 	684 | 	2040 | 	-1013
+**14:32:02** | 	118.8138485 | 	953 | 	2032 | 	-1518
+14:32:02 | 	127.4069043 | 	1166 | 	359 | 	-1529
+14:32:02 | 	128.7554797 | 	1042 | 	-984 | 	-1015
+14:32:02 | 	107.4516026 | 	764 | 	-1205 | 	-919
+14:32:02 | 	99.9677252 | 	811 | 	-1027 | 	-815
+14:32:03 | 	115.6985154 | 	938 | 	-829 | 	-763
+14:32:03 | 	101.0605398 | 	663 | 	-753 | 	-814
+14:32:03 | 	111.1534886 | 	521 | 	-540 | 	-660
+14:32:03 | 	96.26982022 | 	456 | 	-427 | 	-548
+14:32:03 | 	115.0250526 | 	305 | 	-316 | 	-428
+14:32:04 | 	99.79961007 | 	167 | 	-323 | 	-363
+14:32:04 | 	99.9677252 | 	193 | 	-295 | 	-309
+14:32:04 | 	114.5199842 | 	214 | 	-284 | 	-229
+14:32:04 | 	98.37074122 | 	116 | 	-237 | 	-128
+14:32:04 | 	93.49725447 | 	118 | 	-217 | 	-102
+14:32:05 | 	109.6389213 | 	185 | 	-245 | 	-111
+14:32:05 | 	101.3968136 | 	202 | 	-284 | 	-137
+14:32:05 | 	90.64144471 | 	203 | 	-282 | 	-214
+14:32:05 | 	105.0965433 | 	125 | 	-304 | 	-231
+14:32:05 | 	96.01773823 | 	121 | 	-421 | 	-31
+**14:32:06** | 	68.5773743 | 	-1352 | 	-1406 | 	861
+14:32:06 | 	67.15278892 | 	852 | 	43 | 	-1033
+14:32:06 | 	74.1938172 | 	745 | 	131 | 	-1713
+14:32:06 | 	68.32596271 | 	411 | 	756 | 	-676
+14:32:06 | 	63.63406118 | 	-93 | 	1149 | 	-121
+14:32:07 | 	59.61411482 | 	-504 | 	882 | 	-295
+14:32:07 | 	79.64550503 | 	88 | 	809 | 	-264
+14:32:07 | 	82.49829592 | 	127 | 	888 | 	-199
+14:32:07 | 	76.54188622 | 	590 | 	835 | 	-330
+14:32:07 | 	64.72306402 | 	605 | 	523 | 	-897
+14:32:08 | 	55.1772276 | 	61 | 	687 | 	-398
+14:32:08 | 	64.47174555 | 	409 | 	975 | 	-320
+14:32:08 | 	64.30420328 | 	565 | 	759 | 	-502
+14:32:08 | 	51.74621603 | 	99 | 	562 | 	-883
+14:32:08 | 	52.75029744 | 	67 | 	774 | 	-637
+14:32:09 | 	54.59136504 | 	-50 | 	709 | 	-758
+14:32:09 | 	65.89596381 | 	147 | 	789 | 	-427
+14:32:09 | 	48.06541281 | 	-63 | 	668 | 	389
+14:32:09 | 	54.59136504 | 	-128 | 	876 | 	-353
+14:32:09 | 	60.70269693 | 	259 | 	912 | 	-16
+14:32:10 | 	47.39631571 | 	177 | 	788 | 	448
+14:32:10 | 	39.20336527 | 	-119 | 	1132 | 	-31
+14:32:10 | 	49.23643626 | 	-202 | 	962 | 	-636
+14:32:10 | 	55.76312314 | 	369 | 	677 | 	-445
+14:32:10 | 	39.28693425 | 	91 | 	886 | 	174
+14:32:11 | 	39.03622933 | 	-314 | 	935 | 	-566
+14:32:11 | 	31.76841203 | 	153 | 	1248 | 	-1414
+14:32:11 | 	34.94223687 | 	308 | 	119 | 	-1214
+14:32:11 | 	44.2186918 | 	448 | 	341 | 	-190
+14:32:11 | 	37.36501752 | 	374 | 	629 | 	-229
+14:32:12 | 	37.69923842 | 	57 | 	758 | 	-134
+14:32:12 | 	37.61568219 | 	-13 | 	864 | 	-315
+14:32:12 | 	38.20058989 | 	270 | 	909 | 	-664
+14:32:12 | 	39.11979696 | 	390 | 	398 | 	-444
+**14:32:12** | 	40.79129056 | 	430 | 	-292 | 	-424
+14:32:13 | 	44.55313285 | 	-558 | 	-760 | 	197
 
 ## Pictures 
 ![The smaller pi holder](https://github.com/agreen09/Engineering_4_Notebook/blob/master/Small%20Pi%20holder.PNG)
