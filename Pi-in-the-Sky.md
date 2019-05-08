@@ -56,6 +56,8 @@ First launch | 2/7/19 | First launch of the rocket
 Second launch | 3/4/19 | Second launch
 Third launch | 3/27/19 | Third launch, rocket went straight
 Fourth launch | 4/22/19 | Fourth launch
+Fifth launch | [look up date]
+Sixth launch | 5/8
 
 ## First Launch
 The first launch was more of a test than a proper launch. Since the C6 engine was rated for a maximum weight of 113 grams and our rocket weighed 164, we weren't even sure it would get off the ground. It did successfully lift off, but not quite according to plan. The rocket pitched forward soon after it cleared the launch rod, flew in a half circle before righting itself, then flew up several more meters before falling back over and firing straight into the ground. This was before the parachute could deploy or the engine could even cut off, so it continued firing sideways for another second or so. 
@@ -311,6 +313,8 @@ Time | Altitude | Acccel X | Acccel Y | Acccel Z
 14:32:12 | 	39.11979696 | 	390 | 	398 | 	-444
 **14:32:12** | 	40.79129056 | 	430 | 	-292 | 	-424
 14:32:13 | 	44.55313285 | 	-558 | 	-760 | 	197
+
+## Sixth launch
 
 ## Pictures 
 ![The smaller pi holder](https://github.com/agreen09/Engineering_4_Notebook/blob/master/Small%20Pi%20holder.PNG)
