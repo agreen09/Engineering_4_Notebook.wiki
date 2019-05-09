@@ -315,6 +315,11 @@ Time | Altitude | Acccel X | Acccel Y | Acccel Z
 14:32:13 | 	44.55313285 | 	-558 | 	-760 | 	197
 
 ## Sixth launch
+We printed a new, lighter support for the rocket to keep the weakening paper stable while keeping the CoM higher. The original support was stuck inside the rocket and impossible to get out normally, so we cut it in half to replace it with the lighter version. I unpeeled some of the orange paper wrapping before cutting the rocket in half, with the hopes that re-wrapping it would maintain some structural integrity. In hindsight, "cut it in half to make it stronger" may not have been the best plan.
+
+The battery died a few minutes before liftoff, but, since we were already outside and set up when we found out, we settled for video data only and decided to launch regardless. Again, the rocket immediately pitched sideways, but with the new and interesting quirk that it took the launch tower stick with it. This was probably just a little detrimental to the flight path. The rocket landed next to a shed with enough force that it tore in half. The split was between the reinforcement and engine section, where the rocket was weakest. Nothing else was damaged, but it's defintiely time to make a new rocket.
+
+For the next rocket, we'll remake the rocket entirely and use cardstock or some other more durable paper for the inner layer of paper. Mostly, we'll be sure not to cut it in half again.
 
 ## Pictures 
 ![The smaller pi holder](https://github.com/agreen09/Engineering_4_Notebook/blob/master/Small%20Pi%20holder.PNG)
