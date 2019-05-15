@@ -56,7 +56,7 @@ First launch | 2/7/19 | First launch of the rocket
 Second launch | 3/4/19 | Second launch
 Third launch | 3/27/19 | Third launch, rocket went straight
 Fourth launch | 4/22/19 | Fourth launch
-Fifth launch | [look up date]
+Fifth launch | 4/29 or 5/1
 Sixth launch | 5/8
 
 ## First Launch
@@ -146,6 +146,8 @@ This time, the rocket launched almost vertical. We had angled the heavy side int
 
 For the next launch, we'll rebuild the entire rocket body, reprint the Pi Holder with the altimeter moved to the other side for improved balance, and add an LED indicator light so we can make sure the sensors are working.
 
+Video: https://drive.google.com/a/charlottesvilleschools.org/file/d/1AnmzroFgooUzPq5Pu1kg7s1FXn5Prd7I/view?usp=sharing
+
 ## Fourth Launch 
 
 The only major changes we made for this launch were the reprint of the Pi holder to switch the altimeter to be on the same side of the holder as the battery. Wiring got a little annoying, but the rocket was much better weighted for this launch.  The new rocket body, launch tower, and launch signal thing were made out of parts scavenged from the model rocket bin to save assembly time. The SD card was taped in place.
@@ -153,6 +155,8 @@ The only major changes we made for this launch were the reprint of the Pi holder
 The rocket was much better balanced this time. I could balance the full rocket on a finger for a few seconds, as compared to the last iteration where it would immediately fall. The flight was noticeably straighter too, not drifting nearly as far against the wind. The parachute didn't deploy again, leaving the rocket to good old fashioned lithobreaking, but it hit the field instead of asphalt. We have another crumpled rocket, a loosening accelerometer header, and sensor data that, while saved this time, ends on impact. 
 
 For launch hopefully-final number five, we're going to try and make sure the parachute deploys. This might mean adding more recovery wadding, tying it closer to the cone, or just packing it tighter. We'll also look into ways of making a more resilient rocket body so that if/when it crashes again, we won't have to make a new one. We were lucky to have left an almost fully-constructed rocket body from earlier in the year, but now, rebuilds will take way more time.
+
+Video: https://drive.google.com/a/charlottesvilleschools.org/file/d/1T8bnI7E9OukdHGER0_XrUnwLwB9AQ5aa/view?usp=sharing
 
 ### Data
 
@@ -230,6 +234,8 @@ To speed up turnaround, we printed a 50 cm long cylinder to brace and straighten
 Our goal for this launch was to replicate the fourth one but with the parachute actually deploying. The parachute deployed just fine, but the flight itself was more like the second. The rocket tilted to the side again almost immediately after taking off and fired towards the school. The parachute fired without getting stuck this time, and the rocket drifted peacefully into some trees. The rocket probably snagged on a branch, pulling out the Pi-PowerBoost ground and Pi-altimeter 5V wires and ending the data early, but it didn't get stuck.
 
 The only thing that was changed for this launch was the addition of the 3D printed reinforcement, so it's probably what caused the tipping. For the next launch, we'll either lighten the reinforcement to keep the center of mass high or ditch it in favor of something else. 
+
+Video: https://drive.google.com/a/charlottesvilleschools.org/file/d/1uD--pkVMhIbOp_q6Sobq9YwRqznp7Vv8/view?usp=sharing
 
 ### Data 
 
@@ -320,6 +326,9 @@ We printed a new, lighter support for the rocket to keep the weakening paper sta
 The battery died a few minutes before liftoff, but, since we were already outside and set up when we found out, we settled for video data only and decided to launch regardless. Again, the rocket immediately pitched sideways, but with the new and interesting quirk that it took the launch tower stick with it. This was probably just a little detrimental to the flight path. The rocket landed next to a shed with enough force that it tore in half. The split was between the reinforcement and engine section, where the rocket was weakest. Nothing else was damaged, but it's defintiely time to make a new rocket.
 
 For the next rocket, we'll remake the rocket entirely and use cardstock or some other more durable paper for the inner layer of paper. Mostly, we'll be sure not to cut it in half again.
+
+Video: https://drive.google.com/a/charlottesvilleschools.org/file/d/1R0X5csceTpAT-ZNS0ER6cfNxScMToQxI/view?usp=sharing
+https://drive.google.com/file/d/18q086fNwfwigG5NaCjEf7BE9oxhxg3F1/view?usp=sharing
 
 ## Pictures 
 ![The smaller pi holder](https://github.com/agreen09/Engineering_4_Notebook/blob/master/Small%20Pi%20holder.PNG)
