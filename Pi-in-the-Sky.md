@@ -64,7 +64,7 @@ The first launch was more of a test than a proper launch. Since the C6 engine wa
 
 The Pi and all sensors stayed securely in place, including the wiring. The rocket itself was mildly damaged: a fin snapped off on impact with the ground and the elastic cord attaching the cone came out.  
 
-Video: https://www.youtube.com/watch?v=kVO9uL9ZAFs
+Video: [Normal speed](https://www.youtube.com/watch?v=kVO9uL9ZAFs)
 
 ### Data
 
@@ -97,8 +97,7 @@ The nickel didn't seem to have the effect we hoped, but the launch was a definit
 Once again, the Pi and all the sensors and wiring were intact. No fins snapped off the rocket body this time,  but the parachute was melted and singed slightly by the engine. We'll probably replace it for the next launch. 
 
 Videos: 
-https://www.youtube.com/watch?v=qaJJW--wObI&feature=youtu.be
-https://www.youtube.com/watch?v=-XhZyA5f_r4 (slo mo)
+[Slo mo](https://www.youtube.com/watch?v=-XhZyA5f_r4), [normal speed](https://www.youtube.com/watch?v=qaJJW--wObI&feature=youtu.be)
 
 ### Data
 Time | Altitude | Acccel X | Acccel Y | Acccel Z
@@ -146,7 +145,8 @@ This time, the rocket launched almost vertical. We had angled the heavy side int
 
 For the next launch, we'll rebuild the entire rocket body, reprint the Pi Holder with the altimeter moved to the other side for improved balance, and add an LED indicator light so we can make sure the sensors are working.
 
-Video: https://drive.google.com/a/charlottesvilleschools.org/file/d/1AnmzroFgooUzPq5Pu1kg7s1FXn5Prd7I/view?usp=sharing
+Videos: 
+[Slo mo](https://drive.google.com/a/charlottesvilleschools.org/file/d/1AnmzroFgooUzPq5Pu1kg7s1FXn5Prd7I/view?usp=sharing),  [regular](https://drive.google.com/file/d/1JeVd1RGRMJFPADDikN6sb7YMP2Wc65yo/view?usp=sharing)
 
 ## Fourth Launch 
 
@@ -156,7 +156,8 @@ The rocket was much better balanced this time. I could balance the full rocket o
 
 For launch hopefully-final number five, we're going to try and make sure the parachute deploys. This might mean adding more recovery wadding, tying it closer to the cone, or just packing it tighter. We'll also look into ways of making a more resilient rocket body so that if/when it crashes again, we won't have to make a new one. We were lucky to have left an almost fully-constructed rocket body from earlier in the year, but now, rebuilds will take way more time.
 
-Video: https://drive.google.com/a/charlottesvilleschools.org/file/d/1T8bnI7E9OukdHGER0_XrUnwLwB9AQ5aa/view?usp=sharing
+Videos: https://drive.google.com/file/d/1AO91qUrsUkx1olVDREe0RsXPO0tsnlzO/view?usp=sharing
+https://drive.google.com/a/charlottesvilleschools.org/file/d/1T8bnI7E9OukdHGER0_XrUnwLwB9AQ5aa/view?usp=sharing (slo mo)
 
 ### Data
 
@@ -235,7 +236,7 @@ Our goal for this launch was to replicate the fourth one but with the parachute 
 
 The only thing that was changed for this launch was the addition of the 3D printed reinforcement, so it's probably what caused the tipping. For the next launch, we'll either lighten the reinforcement to keep the center of mass high or ditch it in favor of something else. 
 
-Video: https://drive.google.com/a/charlottesvilleschools.org/file/d/1uD--pkVMhIbOp_q6Sobq9YwRqznp7Vv8/view?usp=sharing
+Videos: [Slo mo](https://drive.google.com/a/charlottesvilleschools.org/file/d/1uD--pkVMhIbOp_q6Sobq9YwRqznp7Vv8/view?usp=sharing), [normal speed](https://drive.google.com/file/d/1JeVd1RGRMJFPADDikN6sb7YMP2Wc65yo/view?usp=sharing)
 
 ### Data 
 
@@ -327,8 +328,7 @@ The battery died a few minutes before liftoff, but, since we were already outsid
 
 For the next rocket, we'll remake the rocket entirely and use cardstock or some other more durable paper for the inner layer of paper. Mostly, we'll be sure not to cut it in half again.
 
-Video: https://drive.google.com/a/charlottesvilleschools.org/file/d/1R0X5csceTpAT-ZNS0ER6cfNxScMToQxI/view?usp=sharing
-https://drive.google.com/file/d/18q086fNwfwigG5NaCjEf7BE9oxhxg3F1/view?usp=sharing
+Videos:[Slo mo](https://drive.google.com/a/charlottesvilleschools.org/file/d/1R0X5csceTpAT-ZNS0ER6cfNxScMToQxI/view?usp=sharing), [normal speed](https://drive.google.com/file/d/18q086fNwfwigG5NaCjEf7BE9oxhxg3F1/view?usp=sharing)
 
 ## Pictures 
 ![The smaller pi holder](https://github.com/agreen09/Engineering_4_Notebook/blob/master/Small%20Pi%20holder.PNG)
