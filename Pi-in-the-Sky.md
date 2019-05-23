@@ -332,6 +332,26 @@ For the next rocket, we'll remake the rocket entirely and use cardstock or some 
 
 Videos:[Slo mo](https://drive.google.com/a/charlottesvilleschools.org/file/d/1R0X5csceTpAT-ZNS0ER6cfNxScMToQxI/view?usp=sharing), [normal speed](https://drive.google.com/file/d/18q086fNwfwigG5NaCjEf7BE9oxhxg3F1/view?usp=sharing)
 
+# Seventh Launch
+
+For this launch, we remade the entire rocket using cardstock for the core (not the wrapping) instead of printer paper. Once again, it was made mostly of scavenged parts of other rocket kits so we didn't have to open a new one. Everything else is the same as the other launches more or less. 
+
+The launch itself went off about as perfect as we can probably hope to get it. The rocket stayed in one piece, the parachute deployed, no launch equipment went with it, and it flew mostly straight. It did tilt sideways on launch again, but straightened out before it could tumble. The parachute deployed late enough that we thought at first it failed, but successfully caught the rocket before it could smash into the parking lot. It even got its own parking space. 
+
+The only damage was the increasingly loose altimeter header being bent nearly flat, which makes sense given that it's the only header weak in the directions of acceleration. This Pi had also turned off by the time we recovered the rocket, and no data had been recorded. The Pi shutting down on or by impact wasn't really unusual unusual, but the other times it recorded data until then anyway.
+
+Videos: [Regular speed](https://drive.google.com/a/charlottesvilleschools.org/file/d/1NTFnWfRTmRbSupgFW124qDeWOplrwIYA/view?usp=sharing), [slo mo](https://drive.google.com/file/d/1ctSyhruHozNEPyczfJgY2llsHKAT_usx/view?usp=sharing)
+
+#Eighth (Control) Launch
+
+It's a little late for a control, but we wanted to try a launch without any of the instruments attached just to see how straight, fast, and high the rocket could fly when it wasn't weighed down.
+
+Very.
+
+The rocket went straight up, even more than the fourth launch, the straightest with the Pi. The packaging advertised heights of up to 1000 feet, but we have no way of confirming if our rocket reached that. Since the rocket went so high and fell so slowly, the wind had time to push it far--all the way to the CHS garden.
+
+Videos: [Link](https://drive.google.com/file/d/1GXTxt8G-lVhUOqulrUXAnTPPJp14AXHc/view?usp=sharing). The rocket's too far away to be visible for most of the video, but you ''can'' see my fingers covering the lens because I forgot what side the camera was on. At about 1:04, you can just barely see the rocket as a falling white dot left of the American flag pole.
+
 ## Pictures 
 ![The smaller pi holder](https://github.com/agreen09/Engineering_4_Notebook/blob/master/Small%20Pi%20holder.PNG)
 
