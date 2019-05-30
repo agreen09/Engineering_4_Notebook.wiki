@@ -2,6 +2,8 @@
 
 This is where all of our stuff will go!
 
+## [[Pi in the Sky | Pi in the Sky]]
+
 ## Hello Python
 
 ### Lessons Learned
@@ -67,6 +69,5 @@ Text will go here 2: Electric boogaloo
 
 ### [Code](https://github.com/agreen09/Engineering_4_Notebook/blob/master/Python/Flask/hello_world/app.py)
 
-## [[Pi in the Sky | Pi in the Sky]]
 
 
