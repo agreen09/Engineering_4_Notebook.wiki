@@ -4,6 +4,8 @@ This is where all of our stuff will go!
 
 ## [[Pi in the Sky | Pi in the Sky]]
 
+Building a rocket to launch a Pi!
+
 ## Hello Python
 
 ### Lessons Learned
