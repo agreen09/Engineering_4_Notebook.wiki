@@ -158,8 +158,8 @@ The rocket was much better balanced this time. I could balance the full rocket o
 
 For launch hopefully-final number five, we're going to try and make sure the parachute deploys. This might mean adding more recovery wadding, tying it closer to the cone, or just packing it tighter. We'll also look into ways of making a more resilient rocket body so that if/when it crashes again, we won't have to make a new one. We were lucky to have left an almost fully-constructed rocket body from earlier in the year, but now, rebuilds will take way more time.
 
-Videos: https://drive.google.com/file/d/1AO91qUrsUkx1olVDREe0RsXPO0tsnlzO/view?usp=sharing
-https://drive.google.com/a/charlottesvilleschools.org/file/d/1T8bnI7E9OukdHGER0_XrUnwLwB9AQ5aa/view?usp=sharing (slo mo)
+Videos: [Slo mo,](https://drive.google.com/a/charlottesvilleschools.org/file/d/1T8bnI7E9OukdHGER0_XrUnwLwB9AQ5aa/view?usp=sharing) [normal speed](https://drive.google.com/file/d/1AO91qUrsUkx1olVDREe0RsXPO0tsnlzO/view?usp=sharing)
+
 
 ### Data
 
@@ -342,7 +342,7 @@ The only damage was the increasingly loose altimeter header being bent nearly fl
 
 Videos: [Regular speed](https://drive.google.com/a/charlottesvilleschools.org/file/d/1NTFnWfRTmRbSupgFW124qDeWOplrwIYA/view?usp=sharing), [slo mo](https://drive.google.com/file/d/1ctSyhruHozNEPyczfJgY2llsHKAT_usx/view?usp=sharing)
 
-#Eighth (Control) Launch
+# Eighth (Control) Launch
 
 It's a little late for a control, but we wanted to try a launch without any of the instruments attached just to see how straight, fast, and high the rocket could fly when it wasn't weighed down.
 
